@@ -15,7 +15,7 @@
 ## Next Steps
 
 * [ ] Find out how we need to write code to allow it to possibly run inside Firefox instead of an add-on?
-* [ ] Ask Jorge/add-ons team about features we can easily remove
+* [ ] Ask Jorge/John-Galt/mstriemer/add-ons team about features we can easily remove
 * [ ] See what kinds of add-ons we even need to support (can we ditch XUL?)
 * [ ] File bugs in GitHub
 
