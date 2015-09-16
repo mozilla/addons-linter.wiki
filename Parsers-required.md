@@ -1,0 +1,1 @@
+This page can be used to list the parsers we need to be able to validate add-ons.
