@@ -1,0 +1,1 @@
+We should try and list out all the validation rules we know of by file type. E.g. .js, .rdf, .manifest etc.
