@@ -6,7 +6,7 @@ We should try and list out all the validation rules we know of by file type. E.g
 | Rule name | Addon type | Description | File Type | Source ref |
 | --------- | ---------- | ----------- | --------- | ---------- |
 | invalid_chrome_manifest_subject | theme | chrome.manifest files for full themes are only allowed to have 'skin' and 'style' items. Other types of items are disallowed for security reasons.' | chrome.manifest | [testcases/themes.py](https://github.com/mozilla/amo-validator/blob/master/validator/testcases/themes.py) |
-| theme_js | theme | Themes should not contain executable code. | chrome.manifest | [testcases/scripting.py](https://github.com/mozilla/amo-validator/blob/master/validator/testcases/themes.py) |
+| theme_js | theme | Themes should not contain executable code. | *.js | [testcases/scripting.py](https://github.com/mozilla/amo-validator/blob/master/validator/testcases/themes.py) |
 
 
 
