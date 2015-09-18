@@ -10,7 +10,7 @@
 3. Ship a CLI tool to allow offline validation
 4. Run the JS validator alongside the Python one on the server; see if any bugs crop up, compare performance, etc.
 5. Switch over to only the JS validator on the server
-6. Make an add-on/Firefox build/etc. that allows in-browser validation (needs cementing on what _exactly_ this means :smile:)
+6. Make an add-on/Firefox build/etc. that allows in-browser validation (will talk to an external node module, installed on the user's computer)
 
 ## Next Steps
 
